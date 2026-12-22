@@ -37,7 +37,7 @@ pip install -r requirements.txt
 
 **Download Model**
 
-We prepare two varients of our pre-trained models [Uniformer (recommend)](https://drive.google.com/file/d/1DTmz5WACESD0wfkZ2r0x-zjTwOgd9ov3/view?usp=drive_link) and [Unet](https://drive.google.com/file/d/16DvqjYBfenNEdggLu2fXuMJ6FjxBxQsS/view?usp=drive_link).
+We prepare two variants of our pre-trained models on Hugging Face: [Uniformer (recommend)](https://huggingface.co/shaohao011/BrainMVP/resolve/main/BrainMVP_uniformer.pt) and [Unet](https://huggingface.co/shaohao011/BrainMVP/resolve/main/BrainMVP_unet.pt).
 
 
 **Pre-train**
